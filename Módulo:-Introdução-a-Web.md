@@ -1,6 +1,6 @@
 # Módulo: Introdução a Web
 
-Este módulo dá uma visão geral de como funciona a Web, as tecnologias que a compõem e nos guia na construção e hospedagem de uma página HTML simples utilizando CSS e Javascript.
+Este módulo dá uma visão geral de como funciona a Web, as tecnologias que a compõem e nos guiam na construção e hospedagem de uma página HTML simples utilizando CSS e Javascript.
 Após realização deste módulo deve-se ter um entendimento melhor de como organizar uma página HTML e como as páginas HTML, CSS e Javascript podem ser organizadas e estruturadas.
 
 ## Plano de estudo
